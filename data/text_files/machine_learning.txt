@@ -1,0 +1,10 @@
+
+Basics of Machine Learning -
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed.
+
+Types of Machine Learning:
+Supervised Learning
+Unsupervised Learning
+Reinforcement Learning
+
+Application: Used in recommendation systems, fraud detection, image recognition, healthcare, and predictive analytics.
